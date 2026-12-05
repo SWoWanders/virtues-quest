@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.virtuesquest",
+  "appName": "Virtue's Quest",
+  "webDir": "www",
+  "backgroundColor": "#0F0F1E",
+  "android": {
+    "allowMixedContent": false
+  }
+}

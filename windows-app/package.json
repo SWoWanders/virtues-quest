@@ -1,0 +1,22 @@
+{
+  "name": "virtue-s-quest",
+  "productName": "Virtue's Quest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Virtue's Quest for Windows",
+  "author": "Steve's World of Wanders",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "io.github.swowanders.virtuesquest",
+    "productName": "Virtue's Quest",
+    "files": ["main.js", "app.json", "icon.png"],
+    "extraResources": [{ "from": "www", "to": "www" }],
+    "directories": { "output": "dist" },
+    "win": { "target": [{ "target": "portable", "arch": ["x64"] }], "icon": "icon.png" },
+    "portable": { "artifactName": "${env.EXE_NAME}.exe" }
+  }
+}
